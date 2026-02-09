@@ -1,0 +1,478 @@
+     /* General Styles */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #000000;
+    background-size: cover;
+    color: #fff;
+    line-height: 1.6;
+    animation-timing-function: cubic-bezier(0.39, 0.575, 0.565, 1);
+    -o-animation-timing-function: cubic-bezier(0.39, 0.575, 0.565, 1);
+  }
+  
+  /* Home Section */
+  .home {
+    background-color: #0d0d0d;
+    color: #ffffff;
+    padding: 100px 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    -o-animation-fill-mode: forwards;
+    animation-fill-mode: forwards;
+  }
+  
+  .home .home-content {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+  }
+  
+  .home .text-content {
+    flex: 1;
+    max-width: 600px;
+  }
+  
+  .home .text-content .intro {
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    color: #007bff;
+  }
+  
+  .home .text-content h1 {
+    font-size: 3rem;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    text-shadow: 0px 0px 10px #007bff,
+                 0px 0px 20px #007bff,
+                 0px 0px 40px #007bff,
+                 0px 0px 80px #007bff;
+  }
+  
+  .home .text-content h1 .highlight {
+    color: #000000;
+  }
+  
+  .home .text-content .description {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+  }
+  
+  .home .social-skills {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+  }
+  
+  .home .social-links ul,
+  .home .best-skills ul {
+    display: flex;
+    gap: 15px;
+  }
+  
+  .home .social-links ul li a,
+  .home .best-skills ul li {
+    font-size: 24px;
+    color: #fff;
+    transition: color 0.3s;
+  }
+  
+  .home .social-links ul li a:hover,
+  .home .best-skills ul li:hover {
+    color: #007bff;
+  }
+  
+  .home .image-content {   
+    flex: 1;
+    max-width: 400px;
+  }
+  
+  .home .image-content img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 251, 255, 0.2)
+  }
+  
+  /* About Section */
+  .about-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 4rem 10%;
+    background-color: #0d0d0d;
+    color: #ffffff;
+  }
+  
+  .about-content {
+    max-width: 50%;
+  }
+  .about-content h2 {
+    font-size: 30px;
+    color: #007bff;
+    margin: 1rem 0;
+  }
+  
+  .about-content p {
+    font-size: 16px;
+    line-height: 1 .8;
+    margin-bottom: 30px;
+  }
+  
+  .about-image img {
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 234, 255, 0.1);
+  }
+  
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+  
+  ul {
+    list-style: none;
+  }
+  
+  .Best-languages ul li {
+    font-size: 24px;
+    display: inline-block;
+  }
+  
+  .Best-languages h4 {
+    color: #007bff;
+    text-shadow: 0px 0px 10px #007bff,
+                  0px 0px 20px #007bff,
+                  0px 0px 40px #007bff,
+                  0px 0px 80px #007bff;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  .container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  /* Header */
+  header {
+    background: #111;
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+  
+  nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  nav a {
+    font-size: 20px;
+    font-weight: bold;
+    color: #fff;
+  }
+  
+  nav ul {
+    display: flex;
+    gap: 20px;
+  }
+  
+  nav ul li a:hover {
+    color: #007bff;
+  }
+  
+  /* Sections */
+  section {
+    padding: 80px 0;
+  }
+  
+  h1, h2, h3 {
+    margin-bottom: 20px;
+  }
+  
+  p {
+    margin-bottom: 20px;
+  }
+  
+  .text-center {
+    text-align: center;
+  }
+  
+  /* Home Section */
+  .home {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    text-align: center;
+  }
+  
+  .home h1 span {
+    color: #007bff;
+  }
+  
+  /* About Section */
+  .about {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  
+  .about img {
+    width: 100%;
+    max-width: 100px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 102, 226, 0.1);
+  }
+  
+  .about p {
+    text-align: justify;
+  }
+  
+  .progress-bar {
+  background-color: #000000; /* Background color of the progress bar */
+  border-radius: 5px; /* Rounded corners */
+  height: 20px; /* Increased height of the progress bar */
+  overflow: hidden; /* Hide overflow */
+  }
+  
+  .fill {
+  background-color: #007bff; /* Color of the fill */
+  height: 100%; /* Fill height */
+  width: 0; /* Start with 0 width */
+  transition: width 1s ease; /* Animation effect */
+  }
+  
+  h3 {
+  font-size: 28px; /* Increased font size for skill headings */
+  margin-bottom: 10px; /* Added margin for spacing */
+  }
+  
+  .progress-text {
+  text-align: right; /* Align text to the right */
+  margin-top: 5px; /* Space between bar and text */
+  font-size: 20px; /* Increased font size for progress text */
+  }
+  
+  .grid {
+  display: flex; /* Use flexbox for layout */
+  justify-content: space-between; /* Space out the items */
+  flex-wrap: wrap; /* Allow wrapping */
+  }
+  
+  .grid > div {
+  flex: 1; /* Allow each skill to take equal space */
+  margin: 10px; /* Add margin for spacing */
+  min-width: 250px; /* Minimum width for each skill */
+  } 
+  
+  /* Anime */
+  .Anime .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+  
+  }
+  
+ /* Anime Card Styling */
+.Anime-card {
+    flex: 1 1 calc(50% - 20px); /* Each card takes 50% width minus the gap */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Adds shadow for depth */
+    border-radius: 10px;
+    overflow: hidden; /* Prevents image overflow */
+    background-color: #fff;
+  }
+
+  /* Image Styling to Make Them Big */
+.Anime-card img {
+    width: 100%; /* Makes the image fill the card */
+    height: 400px; /* Fixed height (adjust as needed) */
+    object-fit: cover; /* Crops and scales the image proportionally */
+    display: block;
+  } 
+  
+/* General container and grid styling */
+  /* General container and grid styling */
+  .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  }
+  
+  /* Grid Layout for Cards */
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px; /* Space between cards */
+    justify-content: center; /* Centers items horizontally */
+  }
+
+  /* General styling for the container and grid */
+  .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  }
+  
+  .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  }
+  
+  /* Anime card styling */
+  .Anime-card {
+  position: relative;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .Anime-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+  }
+  
+  .content {
+  padding: 15px;
+  }
+  
+  .Anime-card .content {
+    padding: 20px;
+  }
+  .Anime {
+    padding: 50px 20px; /* Adds space around the section */
+    background-color: #000000; /* Optional background color */
+  }
+  
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .text-center {
+    text-align: center;
+  }
+  
+  .grid {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  
+  .Anime-card {
+    position: relative;
+    width: 300px;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  }
+  
+  .Anime-background {
+    width: 100%;
+    height: 200px; /* Adjust height as needed */
+    background-size: cover;
+    background-position: center;
+    transition: transform 0.3s ease, filter 0 html
+  .3s ease;
+  }
+  
+  .content {
+    padding: 20px;
+    background: #000000;
+    color: rgb(255, 255, 255);
+  }
+  
+  .Anime-card:hover .Anime-background {
+    transform: scale(1.1);
+  }
+  
+  .grid:hover > .Anime-card:not(:hover) {
+    transform: scale(0.9);
+  }
+  
+  .grid:hover > .Anime-card:not(:hover) .Anime-background,
+  .grid:hover > .Anime-card:not(:hover) .content {
+    filter: brightness(0.5) saturate(0) contrast(1.2) blur(20px);
+  }
+  
+  /* Social Media Section */
+  .social-share {
+    text-align: center;
+    margin-top: 40px;
+  }
+  
+  .social-share .title {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+  
+  .social-share ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
+  
+  .social-share ul li {
+    display: inline-block;
+  }
+  
+  .social-share ul li a {
+    font-size: 24px;
+    color: #fff;
+    transition: color 0.3s;
+  }
+  
+  .social-share ul li a:hover {
+    color: #007bff;
+  }
+  
+  .container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+  }
+  .text-center {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+  }
+  .photo-card {
+    border: 1px solid #0b0b0b;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #000000;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  .photo-card img {
+    width: 100%;
+    height: 200px;
+  }
+  
+  /* Footer */
+  footer {
+    text-align: center;
+    padding: 20px 0;
+    background: #111;
+  }
